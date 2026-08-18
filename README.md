@@ -64,3 +64,5 @@ src/
 
 - No hay backend: todos los datos se manejan en memoria en el frontend. Al recargar la página, el estado se reinicia.
 - No se usa `any` en ningún punto del código; todos los parámetros de función están tipados explícitamente.
+
+Sprint 0 completo - Pull Request para revisión.
